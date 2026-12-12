@@ -2,8 +2,7 @@ import { defineConfig } from "vitepress";
 import type { HeadConfig } from "vitepress";
 import { withMermaid } from "vitepress-plugin-mermaid";
 
-// Keeping the sleek orange vector logo that matches your style.css
-const brandLogo = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="%23D95C41" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12.1" y1="11.9" x2="18.9" y2="8.2" /><line x1="12.1" y1="12.1" x2="20.3" y2="12.9" /><line x1="12.2" y1="12.4" x2="16.6" y2="19.1" /><line x1="11.8" y1="12.4" x2="7.3" y2="19.2" /><line x1="11.9" y1="12.1" x2="3.7" y2="13.3" /><line x1="11.8" y1="11.7" x2="7.8" y2="4.4" /></svg>';
+const brandLogo = { light: '/ak-light.svg', dark: '/ak-dark.svg', alt: 'AK' };
 
 const SITE_URL = 'https://blog.abhinkrishna.com';
 const BASE_PATH = '/';
@@ -34,24 +33,34 @@ export default withMermaid(
         gtag('config', 'G-EE4E441Y4N');`
       ],
 
-      // Favicons
-      ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
-      ['link', { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }],
-      ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' }],
+      // Portfolio branding
+      ['link', { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico?v=ak2' }],
+      ['link', { rel: 'icon', type: 'image/png', sizes: '16x16', href: '/favicon-16.png?v=ak2' }],
+      ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon-32.png?v=ak2' }],
+      ['link', { rel: 'icon', type: 'image/png', sizes: '48x48', href: '/favicon-48.png?v=ak2' }],
+      ['link', { rel: 'icon', type: 'image/png', sizes: '96x96', href: '/favicon-96.png?v=ak2' }],
+      ['link', { rel: 'icon', type: 'image/png', sizes: '192x192', href: '/favicon-192.png?v=ak2' }],
+      ['link', { rel: 'icon', type: 'image/png', sizes: '512x512', href: '/favicon-512.png?v=ak2' }],
+      ['link', { rel: 'icon', type: 'image/svg+xml', sizes: 'any', href: '/favicon.svg?v=ak2' }],
+      ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png?v=ak2' }],
 
       // OpenGraph global tags
       ['meta', { property: 'og:type', content: 'website' }],
       ['meta', { property: 'og:site_name', content: 'Abhin Krishna' }],
       ['meta', { property: 'og:locale', content: 'en_US' }],
-      ['meta', { property: 'og:image', content: `${SITE_URL}/og-image.png` }],
+      ['meta', { property: 'og:image', content: `${SITE_URL}/og-image.png?v=ak2` }],
       ['meta', { property: 'og:image:width', content: '1200' }],
       ['meta', { property: 'og:image:height', content: '630' }],
+
+      ['meta', { property: 'og:image:type', content: 'image/png' }],
+      ['meta', { property: 'og:image:alt', content: 'Abhin Krishna — Engineering, AI & Neurotech. AK logo and blue binary brain.' }],
 
       // Twitter Card global tags
       ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
       ['meta', { name: 'twitter:site', content: '@dearabhin' }],
       ['meta', { name: 'twitter:creator', content: '@dearabhin' }],
-      ['meta', { name: 'twitter:image', content: `${SITE_URL}/og-image.png` }],
+      ['meta', { name: 'twitter:image:alt', content: 'Abhin Krishna — Engineering, AI & Neurotech. AK logo and blue binary brain.' }],
+      ['meta', { name: 'twitter:image', content: `${SITE_URL}/og-image.png?v=ak2` }],
     ],
 
     // Dynamic per-page meta tags (og:title, og:description, og:url, canonical)
@@ -131,14 +140,14 @@ export default withMermaid(
       }
     },
 
-    // Custom Mermaid configuration matching the original aesthetic
+    // Custom Mermaid configuration using the portfolio palette
     mermaid: {
       theme: 'base',
       themeVariables: {
-        primaryColor: '#F4F3EE',
-        primaryBorderColor: '#D1D1D1',
-        primaryTextColor: '#1A1A1A',
-        lineColor: '#B3B3B3',
+        primaryColor: '#e8f2ff',
+        primaryBorderColor: '#528cce',
+        primaryTextColor: '#081424',
+        lineColor: '#5785b8',
         fontFamily: 'Inter, sans-serif',
         fontSize: '18px'
       },

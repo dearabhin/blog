@@ -1,31 +1,31 @@
-/* ===== Learn Harness Engineering — Custom VitePress Styles ===== */
+/* ===== Abhin Krishna — Custom VitePress Styles ===== */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap');
 
 /* ---------- CSS Variables (Light) ---------- */
 :root {
-  /* Anthropic / Claude Docs Style Colors */
-  --vp-c-bg: #FAF9F5;
-  --vp-c-bg-alt: #F4F3EE;
+  /* Portfolio light palette */
+  --vp-c-bg: #f8fbff;
+  --vp-c-bg-alt: #edf3fb;
   --vp-c-bg-elv: #FFFFFF;
-  --vp-c-bg-soft: #F4F3EE;
+  --vp-c-bg-soft: #edf3fb;
 
-  --vp-c-text-1: #1A1A1A;
-  --vp-c-text-2: #4A4A4A;
-  --vp-c-text-3: #757575;
+  --vp-c-text-1: #081424;
+  --vp-c-text-2: #475669;
+  --vp-c-text-3: #57677c;
   
-  /* Brand - Orange */
-  --vp-c-brand-1: #D95C41;
-  --vp-c-brand-2: #C14E36;
-  --vp-c-brand-3: #A8412B;
-  --vp-c-brand-soft: rgba(217, 92, 65, 0.1);
+  /* Portfolio blue */
+  --vp-c-brand-1: #135eb6;
+  --vp-c-brand-2: #0b4c9a;
+  --vp-c-brand-3: #104685;
+  --vp-c-brand-soft: rgba(19, 94, 182, 0.1);
 
   /* Sidebar */
   --vp-sidebar-width: 296px;
-  --vp-sidebar-bg-color: #F4F3EE;
-  --vp-c-divider: rgba(0, 0, 0, 0.08);
+  --vp-sidebar-bg-color: #edf3fb;
+  --vp-c-divider: #19345333;
 
   /* Layout tweaks */
-  --vp-nav-bg-color: #FAF9F5;
+  --vp-nav-bg-color: #f8fbff;
   --vp-layout-max-width: 1376px;
 
   /* Typography */
@@ -33,26 +33,54 @@
   --vp-font-family-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
 }
 
-/* ---------- Dark mode overrides (Anthropic style dark mode if needed) ---------- */
+/* ---------- Dark mode overrides ---------- */
 .dark {
-  --vp-c-bg: #1A1A1A;
-  --vp-c-bg-alt: #141414;
-  --vp-c-bg-elv: #242424;
-  --vp-c-bg-soft: #141414;
+  --vp-c-bg: #030507;
+  --vp-c-bg-alt: #080c12;
+  --vp-c-bg-elv: #0f151e;
+  --vp-c-bg-soft: #080c12;
 
-  --vp-c-text-1: #E5E5E5;
-  --vp-c-text-2: #B3B3B3;
-  --vp-c-text-3: #808080;
+  --vp-c-text-1: #f5f7fc;
+  --vp-c-text-2: #a4abb8;
+  --vp-c-text-3: #909bad;
   
-  --vp-c-brand-1: #E07A64;
-  --vp-c-brand-2: #D95C41;
-  --vp-c-brand-3: #C14E36;
-  --vp-c-brand-soft: rgba(224, 122, 100, 0.15);
+  --vp-c-brand-1: #6cabff;
+  --vp-c-brand-2: #93c3ff;
+  --vp-c-brand-3: #2368bd;
+  --vp-c-brand-soft: rgba(108, 171, 255, 0.15);
 
-  --vp-sidebar-bg-color: #141414;
-  --vp-nav-bg-color: #1A1A1A;
-  --vp-c-divider: rgba(255, 255, 255, 0.1);
+  --vp-sidebar-bg-color: #080c12;
+  --vp-nav-bg-color: #030507;
+  --vp-c-divider: #ffffff24;
 }
+
+
+/* Shared accents use VitePress variables so the appearance switch stays native. */
+:root, .dark {
+  --vp-c-border: var(--vp-c-divider);
+  --vp-c-gutter: var(--vp-c-divider);
+  --vp-home-hero-name-color: var(--vp-c-brand-1);
+  --vp-button-brand-bg: var(--vp-c-text-1);
+  --vp-button-brand-text: var(--vp-c-bg);
+  --vp-button-brand-hover-bg: var(--vp-c-brand-1);
+  --vp-button-brand-hover-text: var(--vp-c-bg);
+  --vp-button-brand-active-bg: var(--vp-c-brand-2);
+  --vp-button-brand-active-text: var(--vp-c-bg);
+  --vp-button-alt-text: var(--vp-c-text-1);
+  --vp-button-alt-bg: transparent;
+  --vp-button-alt-border: var(--vp-c-divider);
+  --vp-button-alt-hover-bg: var(--vp-c-brand-soft);
+  --vp-button-alt-hover-border: var(--vp-c-brand-1);
+  --vp-button-alt-hover-text: var(--vp-c-text-1);
+  --vp-c-default-soft: var(--vp-c-bg-soft);
+  --vp-code-bg: var(--vp-c-bg-soft);
+  --vp-code-block-bg: var(--vp-c-bg-elv);
+  --vp-local-search-highlight-bg: var(--vp-c-brand-1);
+  --vp-local-search-highlight-text: var(--vp-c-bg);
+}
+
+::selection { background: #1c6cb9; color: white; }
+.VPHome .card:hover h3 { color: var(--vp-c-brand-1) !important; }
 
 /* ---------- Global typography ---------- */
 .vp-doc {
@@ -196,7 +224,7 @@
 
 .VPFeature:hover {
   border-color: var(--vp-c-brand-1) !important;
-  box-shadow: 0 4px 20px rgba(99, 102, 241, 0.1) !important;
+  box-shadow: 0 4px 20px rgba(19, 94, 182, 0.1) !important;
   transform: translateY(-2px) !important;
 }
 
@@ -247,9 +275,9 @@
 }
 
 .VPSidebar .VPSidebarItem.is-active > .item > .link {
-  color: var(--vp-c-text-1) !important;
+  color: var(--vp-c-brand-1) !important;
   font-weight: 600 !important;
-  background-color: rgba(0, 0, 0, 0.06) !important;
+  background-color: var(--vp-c-brand-soft) !important;
 }
 
 .VPSidebar .VPSidebarItem.is-active > .item > .link::before {
@@ -261,7 +289,7 @@
 }
 
 .dark .VPSidebar .VPSidebarItem.is-active > .item > .link {
-  background-color: rgba(255, 255, 255, 0.08) !important;
+  background-color: var(--vp-c-brand-soft) !important;
 }
 
 @media (min-width: 768px) and (max-width: 959px) {
@@ -361,10 +389,10 @@
   gap: 10px;
 }
 
-/* Nav Logo Fix */
+/* AK wordmark keeps the portfolio SVG aspect ratio. */
 .VPNavBarTitle .logo {
-  height: 28px;
-  width: 28px;
+  height: 24px;
+  width: auto;
   margin-right: 2px;
   border-radius: 0;
 }
@@ -389,7 +417,7 @@
 
 /* Nav Action Button (Try Harness) */
 .VPNavBarMenuLink[href*="learn-harness-engineering/blob/main/docs/"] {
-  background-color: #1A1A1A !important;
+  background-color: #081424 !important;
   color: #FFFFFF !important;
   border-radius: 20px !important;
   padding: 0 16px !important;
@@ -404,18 +432,18 @@
 }
 
 .VPNavBarMenuLink[href*="learn-harness-engineering/blob/main/docs/"]:hover {
-  background-color: #333333 !important;
+  background-color: #135eb6 !important;
   color: #FFFFFF !important;
 }
 
 .dark .VPNavBarMenuLink[href*="learn-harness-engineering/blob/main/docs/"] {
-  background-color: #E5E5E5 !important;
-  color: #1A1A1A !important;
+  background-color: #f5f7fc !important;
+  color: #081424 !important;
 }
 
 .dark .VPNavBarMenuLink[href*="learn-harness-engineering/blob/main/docs/"]:hover {
   background-color: #FFFFFF !important;
-  color: #1A1A1A !important;
+  color: #081424 !important;
 }
 
 .VPNavBarMenuLink[href*="learn-harness-engineering/blob/main/docs/"]::after {
@@ -428,7 +456,7 @@
 }
 
 .VPNavBarMenuLink.active:not([href*="learn-harness-engineering/blob/main/docs/"]) {
-  color: var(--vp-c-text-1) !important;
+  color: var(--vp-c-brand-1) !important;
 }
 
 .VPNavBarMenuLink.active:not([href*="learn-harness-engineering/blob/main/docs/"])::after {
@@ -438,7 +466,7 @@
   left: 0;
   right: 0;
   height: 2px;
-  background-color: var(--vp-c-text-1);
+  background-color: var(--vp-c-brand-1);
 }
 
 .dark .VPNavBarMenuLink.active:not([href*="learn-harness-engineering/blob/main/docs/"]) {
@@ -447,7 +475,7 @@
 
 /* GitHub Black Button */
 .VPNavBarSocialLink {
-  background-color: #1A1A1A !important;
+  background-color: #081424 !important;
   color: #FFFFFF !important;
   border-radius: 20px;
   padding: 0 16px 0 12px !important;
@@ -461,7 +489,7 @@
 }
 
 .VPNavBarSocialLink:hover {
-  background-color: #333333 !important;
+  background-color: #135eb6 !important;
 }
 
 .VPNavBarSocialLink::after {
@@ -473,8 +501,8 @@
 }
 
 .dark .VPNavBarSocialLink {
-  background-color: #E5E5E5 !important;
-  color: #1A1A1A !important;
+  background-color: #f5f7fc !important;
+  color: #081424 !important;
 }
 
 .dark .VPNavBarSocialLink:hover {
